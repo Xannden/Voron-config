@@ -2,7 +2,7 @@
   "active_printer_id": "default",
   "brightness": 100,
   "completion_alert": 2,
-  "config_version": 35,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "animations_enabled": true,
@@ -13,9 +13,9 @@
     "gcode_render_mode": 2,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 3.399597,
+      "frame_ms": 3.257801,
       "passed": true,
-      "version": "1.1.1 (334379d)"
+      "version": "1.1.3 (51228a1)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -64,8 +64,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "",
-    "restarted_for_reported": ""
+    "restarted_for_bundled": "1.4.4",
+    "restarted_for_reported": "1.4.2",
+    "restarted_moonraker": "2032a3ad-3168-468f-b2d9-0448518690a1/37125@12512"
   },
   "print_start_history": {
     "entries": [
@@ -371,7 +372,7 @@
             "temperature_sensor host",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-06T18:40:34Z"
+          "timestamp": "2026-12-13T17:13:05Z"
         },
         "optional": [
           "filament_switch_sensor tool_end",
