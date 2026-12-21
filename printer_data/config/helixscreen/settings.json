@@ -64,9 +64,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "1.4.4",
-    "restarted_for_reported": "1.4.2",
-    "restarted_moonraker": "2032a3ad-3168-468f-b2d9-0448518690a1/37125@12512"
+    "restarted_for_bundled": "",
+    "restarted_for_reported": "",
+    "restarted_moonraker": ""
   },
   "print_start_history": {
     "entries": [
@@ -372,7 +372,7 @@
             "temperature_sensor host",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-13T17:13:05Z"
+          "timestamp": "2026-12-15T18:00:16Z"
         },
         "optional": [
           "filament_switch_sensor tool_end",
